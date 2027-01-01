@@ -1,0 +1,35 @@
+{
+  "figures": [
+    {
+      "id": "F03",
+      "kind": "origin",
+      "type": "simulation",
+      "purpose": "检验两跳独立丢包模型中端到端丢包概率与单跳丢包概率的关系，对照理论曲线与蒙特卡罗仿真。",
+      "caption": "图3 两跳端到端丢包率的理论值与仿真值",
+      "caption_en": "Fig. 3. Theoretical and Simulated End-to-End Packet Loss Rates over Two Hops.",
+      "template": "trend",
+      "code": "simulate.py",
+      "data": "loss.csv",
+      "raw": "counts.csv",
+      "sha256": "26d8f27f14dbeddb8b5fe6a6d7a510c8bafc7c72663f6c444ffbf77a269d6aa7",
+      "recipe": "执行 python -B simulate.py --check。两跳独立等丢包率，无重传。单跳丢包率从0%至10%，每点20次，每次5000包，每包生成两次独立均匀随机数。首跳丢失时不重复计次。每个概率点用合计丢包数除以100000，按百分数表示。种子及独立重复计数见 counts.csv。理论端到端丢包概率为1−(1−p)²，p 为单跳丢包概率。两序列均已按百分数存储。只画原始采样位置的折线或标记，不拟合、平滑或自动补加误差条。",
+      "columns": [
+        {
+          "name": "LinkLoss_pct",
+          "role": "横轴，单跳丢包率",
+          "unit": "%"
+        },
+        {
+          "name": "Theory_pct",
+          "role": "纵轴，理论值",
+          "unit": "%"
+        },
+        {
+          "name": "Simulation_pct",
+          "role": "纵轴，蒙特卡罗仿真值",
+          "unit": "%"
+        }
+      ]
+    }
+  ]
+}

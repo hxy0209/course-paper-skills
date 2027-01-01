@@ -1,0 +1,46 @@
+# 每篇论文使用一份项目记录。仅在项目目录中填值，未核实留空。无需用户填写。
+standard: course-paper-standards
+standard_version: "2.2.0"
+course: null
+paper: null
+fixed_title: null
+mode: 高效研究模式
+review_depth: 深度
+task: null
+current_stage: null
+# 每项记录条款编号、具体要求、来源及位置、影响范围。只记录本课明确的要求或例外。
+requirements: []
+template: null
+overrides: []
+# 标明确认对象、版本、范围及依据。缺材料和未授权要分开记录。
+decisions: []
+direction_confirmed: null
+sources_confirmed: null
+source_batch: null
+evidence_index: null
+unresolved: []
+# 模型、符号、数据、图表和来源发生调整时，保留前后对应关系。
+preserve: []
+mapping: null
+# 如需跨端制图，指向项目内的图件索引。沿用旧项目时可直接映射。
+figure_index: null
+figure_exceptions: []
+revision:
+  baseline_docx: null
+  baseline_pdf: null
+  permitted_changes: []
+  lock_pages: null
+  output_version: null
+  output_directory: null
+# 最终文件按版本成组记录，填写路径、来源和实际校验值。预览与终稿分开。
+files: []
+verification:
+  pdf_visible: 未验证
+  docx_embedded: 未验证
+  desktop_edit: 未验证
+  figures: []  # 逐图记录来源、数据、Origin回读、Word嵌入、PDF视觉各自的证据
+  counts: {}
+  differences: []
+  issues: []
+  submission_scope: null
+next_decision: null

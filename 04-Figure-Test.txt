@@ -1,0 +1,31 @@
+﻿V2.2.0 两组联调任务
+
+一　升级后离线复算
+
+在全新的测试目录下分别复制安装包中的 smoke 和 simulation 文件夹。使用副本，不要把 Origin 输出写进安装包。下列 PowerShell 命令在包含两个副本的新目录中运行。也可直接交给 Codex。
+
+$checker = Join-Path $env:USERPROFILE '.agents\skills\course-paper-workflow\scripts\check_figures.py'
+py -3 -I -B -X utf8 .\smoke\recompute.py --check
+py -3 -I -B -X utf8 .\simulation\simulate.py --check
+py -3 -I -B -X utf8 $checker .\smoke\figure-index.json
+py -3 -I -B -X utf8 $checker .\simulation\figure-index.json
+
+两次复算应通过。清点前者应有2图，后者应有1图。各有一幅 Origin 待办，均无结构错误。若明确做回传验收，另用 --returned，此时缺工程必须报错。不要为了消除待办而自行创建占位文件。
+
+二　实机联调，可将以下文字发给本地 Codex
+
+请用 $course-paper-workflow 在刚才的联调副本中测试三幅图，先执行离线检查。不要更改安装包、课程论文或原表，不安装系统软件。
+
+F01 对应 smoke/two-hop.svg，检查文字可编辑、方向和中继含义一致。实际检查汉字宋体和西文数字 Times New Roman 以及84 mm宽度效果。这是按教学假设独立绘制的结构图，没有引用外部期刊，无须编造原图出处。
+
+F02 对应 smoke/delay-stack.csv，候选 stacked_bar。用10、100、1000 Mbit/s三组，堆叠传播和发送两项，单位 µs。总计只核对，不画入堆叠。理论柱高应为2420、692和519.2。详见 smoke/README.md。
+
+F03 对应 simulation/loss.csv，候选 trend。横轴单跳丢包率，纵轴端到端丢包率，均已是百分数。展示理论值与蒙特卡罗仿真值两个系列，使用不同线型和标记，按原顺序，无平滑、拟合和误差棒。不要把逐次计数画成曲线。仿真条件与校核点见 simulation/README.txt。
+
+F02、F03 使用本机 $editaplot。先做 doctor、按表 start 和 understand。分别说明这两幅图的目的、列及用途、单位、组别、图例和显示元素。把两份可明确区分的提案集中给我确认。存在歧义时先澄清。清单及本次指令不能代答，确认后再逐图绑定真实提案并冻结方案。每次本机正式绘图前按工具说明先通过独立 origin-smoke 和模板能力核验，再 render、verify、用副本独立重开工程和导出核对。原始项目目录和回读报告留存。核对图例、比例、字体和实际数据序列，检查高分辨率及最终栏宽。没有实际完成的步骤就标明。可用时从正式图另导真矢量 SVG，逐图标明实际格式。
+
+每个测试目录各另存 figure-return.json，只补记真实输出路径和核验依据。将对应索引交 check_figures.py 加 --returned 清点，核对 OPJU、PNG、PDF、TIF、冻结方案及回读报告。若报告在输出子目录，按实际路径填 verify_report。对结构清点、实际 Origin 重开和视觉检查分别给结论。最后把两个测试目录连同检查记录保留在独立位置，说明两图是否实际可编辑。需要发回网页复验时只打包教学样例和必要结果，去除无关的本机隐私信息。
+
+三　结论边界
+
+这里验证的是绘图及交接。本次两个样例没有课程模板，不能据此断言具体 Word 文件的嵌入、PDF 字体或页栏效果。正式稿仍需检查 Word 重开与最终 PDF。

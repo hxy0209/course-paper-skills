@@ -1,0 +1,13 @@
+interface:
+  display_name: 课程论文研究与写作
+  short_description: 默认高效研究，整批精读并保留模型与推导，写成完整初稿，也可逐阶段讨论
+  default_prompt: 请用 $course-paper-research 按共享规范研究这道课程题，确认方向和文献范围后，精读所需全文、完成适用验证并交付完整初稿。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

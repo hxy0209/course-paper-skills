@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="84mm" height="27mm" viewBox="0 0 1008 324"
+     xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">单个分组的两跳存储转发</title>
+  <desc id="desc">发送端发出一个1200 B的分组。中继节点收齐整个分组后，按相同速率转发至接收端。两跳的传播时延合计500 µs。</desc>
+  <g font-family="SimSun, 宋体, 'Noto Serif CJK SC', serif" font-size="36" text-anchor="middle" fill="#132e45">
+    <g id="source">
+      <rect x="12" y="15" width="192" height="186" rx="9" fill="#f5f8fc" stroke="#173b56" stroke-width="4"/>
+      <text x="108" y="88" font-size="40">发送端</text>
+      <text x="108" y="158" font-family="Times New Roman, 'Liberation Serif', serif" font-size="40">1200 B</text>
+    </g>
+    <g id="hop-1">
+      <text x="295" y="74">第一跳</text>
+      <path d="M204 108H352" fill="none" stroke="#173b56" stroke-width="5"/>
+      <path d="M350 95L381 108L350 121Z" fill="#173b56"/>
+      <text x="295" y="165" font-family="Times New Roman, 'Liberation Serif', serif" font-size="41" font-style="italic">R</text>
+    </g>
+    <g id="relay">
+      <rect x="386" y="15" width="236" height="186" rx="9" fill="#e3f4f1" stroke="#09675f" stroke-width="4"/>
+      <text x="504" y="88" font-size="40">中继节点</text>
+      <text x="504" y="158" fill="#084f49">收齐后转发</text>
+    </g>
+    <g id="hop-2">
+      <text x="713" y="74">第二跳</text>
+      <path d="M622 108H770" fill="none" stroke="#173b56" stroke-width="5"/>
+      <path d="M768 95L799 108L768 121Z" fill="#173b56"/>
+      <text x="713" y="165" font-family="Times New Roman, 'Liberation Serif', serif" font-size="41" font-style="italic">R</text>
+    </g>
+    <g id="destination">
+      <rect x="804" y="15" width="192" height="186" rx="9" fill="#f5f8fc" stroke="#173b56" stroke-width="4"/>
+      <text x="900" y="88" font-size="40">接收端</text>
+      <text x="900" y="158" font-family="Times New Roman, 'Liberation Serif', serif" font-size="40">1200 B</text>
+    </g>
+    <g id="propagation">
+      <path d="M108 218V237H493L504 248L515 237H900V218" fill="none" stroke="#476073" stroke-width="3.5"/>
+      <text x="445" y="299">两跳总传播时延</text>
+      <text x="635" y="299" font-family="Times New Roman, 'Liberation Serif', serif" font-size="40">500 µs</text>
+    </g>
+  </g>
+</svg>

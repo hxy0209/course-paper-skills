@@ -1,0 +1,16 @@
+﻿独立绘图工具接入说明
+
+此文件供需要正式绘制结果图时使用。课程升级程序不联网安装第三方项目。已安装并可用时先检查版本并沿用，不重复安装。选择发送以下任务会授权本地 Codex 按其中范围处理 EditaPlot，缺少 Python 或 Origin 时仍须单独决定。
+
+项目主页  https://github.com/hang-jin/editaplot
+本次对照的公开文档版本  3ecf98224454342c7e4951ac031c6acc1d58852d
+可复核链接  https://github.com/hang-jin/editaplot/tree/3ecf98224454342c7e4951ac031c6acc1d58852d
+Origin 官方 SVG 说明  https://www.originlab.com/releasenotes/detail.aspx?id=2022b3ORG-6100
+
+发给本地 Codex 的任务
+
+请为 V2.2.0 课程论文工作流单独接入 $editaplot，先只读检查电脑上是否已有同名入口、完整 runtime、真实 Windows 10/11 x64 桌面、64位 CPython 3.11 或 3.12、Origin/OriginPro 与当前登录用户环境。不能确认是否实体机时先核实。保留已有的 Word、MathType 和排版虚拟环境。缺 Origin 时报告缺口，不安装、注册或修改 Origin。
+
+若已有合适版本则直接复用并记录版本和路径。若缺 EditaPlot 并且前提满足，允许从 https://github.com/hang-jin/editaplot 下载完整项目到 本地独立工具目录 下新的专用子目录，保留 runtime 和依赖锁文件。优先核对上面的文档版本，若使用更新版则核对最新 SKILL.md、运行方式、支持环境和输出差异，记录实际版本。先查看安装操作再按该项目要求用根目录 editaplot.cmd setup 和 doctor，只在项目内创建绘图依赖环境，并安装当前用户入口。若无合适版本的 Python，先说明，未获得确认不要安装 Python。禁止把 Python 3.14 排版环境改为绘图环境。
+
+不覆盖现有定制版本，不安装 Origin，不改注册表、DCOM、全局环境变量、系统执行策略或 Office 设置，不申请管理员权限。使用专用实例，不干扰已打开的工程。只报告已实际完成的检查。doctor 通过后仍需 04-Figure-Test.txt 中的实际连通、模板和出图测试，不能提前宣称可出正式图。

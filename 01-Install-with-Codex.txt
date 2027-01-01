@@ -1,0 +1,13 @@
+﻿以下内容可直接交给 Windows 本地 Codex。下载位置不同只改第一行。
+
+请在 本地独立工具目录 找到 CoursePaperSkills-Windows-v2.2.0.zip，把课程论文五个模块从 V2.0.0 或 V2.1.0 升级到 V2.2.0。
+
+1. 用当前用户的 Windows 原生环境，把完整 ZIP 解压到新的独立目录，找到含 README.txt、manage.py 和 manifest.json 的目录。不要把整个解压包复制到技能目录。核对外部提供的 ZIP 摘要（如有）、ZIP CRC 及 SHA256SUMS.txt 的所有条目，检查安装脚本并阅读 README.txt。不要重复使用旧版或修改过的包。
+2. 在包根依次执行下列操作。用系统已安装的原生 Python 3.10+，不要从安装包加载解释器。前一步失败先诊断。
+py -3 -I -B -X utf8 .\manage.py plan
+py -3 -I -B -X utf8 .\manage.py install
+py -3 -I -B -X utf8 .\manage.py verify
+py -3 -I -B -X utf8 .\manage.py doctor
+3. 只允许升级 %USERPROFILE%\.agents\skills 下对应五项并自动备份。发现未知修改或重名时保留原件，说明具体冲突，不自行加 --replace。不得改动历史论文、其他技能、软件、注册表、执行策略或全局环境。保留已有的 Word、MathType、Pandoc 和专用 Python 环境。无需管理员权限。
+4. 核对48份文件、5个入口和4项模块连接，核对共享规范 references/standards.md 和 references/figures.md 的摘要。核对一次 Codex 实际识别情况和是否有重复路径。报告本次备份编号、位置、恢复命令、各模块版本及未核实项。
+5. 把 smoke 和 simulation 复制到全新联调目录。按 04-Figure-Test.txt 的离线步骤运行两个 --check 和两份图件清点，不要在包内生成额外文件。缺少正式工程的提示属于交接阶段预期。此阶段只检查 EditaPlot、可用的 Python 3.11/3.12 x64 和 Origin/OriginPro 的存在情况，不下载依赖、不启动桌面绘图，不将环境发现记为制图通过。将本次解压目录和联调副本目录留给后续步骤。

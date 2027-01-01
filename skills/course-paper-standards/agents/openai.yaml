@@ -1,0 +1,13 @@
+interface:
+  display_name: 课程论文共享规范
+  short_description: 统一研究模式、证据、公式、图表和交付规则，按课程要求与模板适配
+  default_prompt: 请用 $course-paper-standards 根据这门课的要求和模板确定适用规范，沿用已确认的选择并按当前研究模式推进。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

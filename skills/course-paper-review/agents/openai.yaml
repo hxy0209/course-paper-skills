@@ -1,0 +1,13 @@
+interface:
+  display_name: 课程论文独立审稿与复验
+  short_description: 默认深度只读审稿，一次汇报推导、数据、引文和版面问题，支持逐阶段讨论
+  default_prompt: 请用 $course-paper-review 按本课要求和共享规范深度审稿，只审不改，一次汇报能否提交、具体证据和必须修正的问题。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

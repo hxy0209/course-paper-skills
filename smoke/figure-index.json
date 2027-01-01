@@ -1,0 +1,43 @@
+{
+  "figures": [
+    {
+      "id": "F01",
+      "kind": "diagram",
+      "purpose": "说明中继须先收齐整个分组再转发，因此同一个分组要经历两次发送。",
+      "caption": "图1 两跳存储转发示意图（按算例假设自绘）",
+      "mode": "original",
+      "svg": "two-hop.svg",
+      "basis": "本例自设一条含一个中继的路径，独立绘制。单个分组长1200 B，两跳速率同为 R，两跳传播时延合计500 µs，处理与排队时延均为零。"
+    },
+    {
+      "id": "F02",
+      "kind": "origin",
+      "purpose": "以10 Mbit/s为基准，对比两跳链路同步提速后发送时延的变化和固定传播时延的贡献。",
+      "caption": "图2 不同链路速率下的两跳理论时延分解",
+      "type": "theory",
+      "code": "recompute.py",
+      "raw": "delay-raw.csv",
+      "data": "delay-stack.csv",
+      "sha256": "e0271a2e9e5875a22d8472631ef345fa55b1af42ce78b09dc31adebcbf7ce6c8",
+      "recipe": "运行 python -B recompute.py --check。按图1的模型从首比特开始发送计至末比特到达，两跳等速，每跳速率 R 依次取10、100、1000 Mbit/s。每跳发送时延为9600/R µs，两跳发送时延为其两倍，再加固定传播时延500 µs。每个速率计算一次，无随机项、重复采样或误差条。将速率写为带单位的类别，原样保留两项分量。仅堆叠这两项，原始表的 Total_us 仅供校核。",
+      "template": "stacked_bar",
+      "columns": [
+        {
+          "name": "Category",
+          "role": "横轴类别，按原表顺序显示每跳链路速率，标签已含 Mbit/s",
+          "unit": "类别"
+        },
+        {
+          "name": "Propagation_us",
+          "role": "底层序列，两跳传播时延之和，图例为传播时延",
+          "unit": "µs"
+        },
+        {
+          "name": "Transmission_us",
+          "role": "上层序列，两跳发送时延之和，图例为发送时延",
+          "unit": "µs"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# All distributed files are hashed as raw bytes, including Windows command files.
+* -text

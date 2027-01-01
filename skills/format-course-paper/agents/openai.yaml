@@ -1,0 +1,13 @@
+interface:
+  display_name: 课程论文排版与复验
+  short_description: 按课程模板排版，核对 MathType、引文与逐栏留白，保护局部修订范围
+  default_prompt: 请用 $format-course-paper 按本课模板与共享规范排版，在副本中保留可编辑 MathType 公式，核对引文并逐页逐栏复验导出结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

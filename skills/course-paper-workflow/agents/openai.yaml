@@ -1,0 +1,13 @@
+interface:
+  display_name: 课程论文全流程
+  short_description: 从老师给题到交稿，统一衔接研究写作、模板排版和独立复验，默认高效模式
+  default_prompt: 请用 $course-paper-workflow 从老师给出的课程题目开始，按共享规范衔接研究写作、排版和独立审稿，沿用已经确认的决定。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

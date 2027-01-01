@@ -1,0 +1,4 @@
+Rate_Mbit_s,Packet_B,Hops,Propagation_us,Per_hop_transmission_us,Transmission_us,Total_us
+10,1200,2,500,960,1920,2420
+100,1200,2,500,96,192,692
+1000,1200,2,500,9.6,19.2,519.2

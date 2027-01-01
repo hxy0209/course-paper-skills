@@ -1,0 +1,36 @@
+# Local caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Keep private projects, raw reports and local results outside this repository
+*.doc
+*.docx
+*.pdf
+*.opj
+*.opju
+*.key
+*.pem
+*.zip
+*.log
+*.bak
+~$*
+/private/
+/outputs/
+/work/
+/backups/
+
+/*.zip.sha256
+/README(1).md
+/.audit/
+*.opj*
+*.pfx
+*.p12
